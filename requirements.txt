@@ -1,0 +1,15 @@
+pyppeteer 
+beautifulsoup4 
+requests
+asyncio
+pyppeteer
+pyppeteer-stealth
+python-dotenv==1.1.1
+langchain==0.3.27
+langchain-openai==0.3.32
+langgraph==0.6.7
+newspaper3k==0.2.8
+trafilatura==2.0.0
+feedparser==6.0.11
+playwright==1.55.0
+capsolver==1.0.7
